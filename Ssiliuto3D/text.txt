@@ -1,0 +1,8 @@
+Ssiliuto3D/
+├── frontend/
+│   ├── app/
+│   └── components/
+├── backend/
+│   └── app/
+│       ├── routers/
+│       └── tasks/
